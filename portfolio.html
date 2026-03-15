@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Northwood Design Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><img src="https://northwooddp.com/wp-content/uploads/2019/11/NW-Logo-Nov-2019_RESIZED_TEST_2-2.png" alt="Northwood Design Partners" class="logo-img"></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="members/login.html" class="btn-outline">Partner Login</a>
+    </nav>
+  </header>
+
+  <main class="portfolio-page">
+    <h1>Our Featured Projects</h1>
+    <p style="color: var(--muted); margin-bottom: 2rem;">Office furniture and architectural millwork for leading companies.</p>
+    <div class="portfolio-grid portfolio-with-images">
+      <a href="https://northwooddp.com/portfolio/25-lusk/" class="portfolio-item" id="25-lusk" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/25LUSK/6-387x627.jpg" alt="25 Lusk">
+        <span>25 Lusk</span>
+        <small>Repurposed warehouse, Old SF alley. Four Star Food.</small>
+      </a>
+      <a href="https://northwooddp.com/portfolio/555-fulton/" class="portfolio-item" id="555-fulton" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/555Fulton/1aa-387x627.jpg" alt="555 Fulton">
+        <span>555 Fulton</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/analog-devices/" class="portfolio-item" id="analog-devices" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/AnalogDevices/1hero-387x627.jpg" alt="Analog Devices">
+        <span>Analog Devices</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/ancestry/" class="portfolio-item" id="ancestry" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Ancestry/1-387x627.jpg" alt="Ancestry">
+        <span>Ancestry</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/google/" class="portfolio-item" id="google" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Google/1-387x627.jpg" alt="Google">
+        <span>Google</span>
+        <small>Variety. Fun, creative themes.</small>
+      </a>
+      <a href="https://northwooddp.com/portfolio/facebook/" class="portfolio-item" id="facebook" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Facebook/2A-FACEBOOK-387x627.jpg" alt="Facebook">
+        <span>Facebook</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/dropbox/" class="portfolio-item" id="dropbox" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Dropbox/0-387x627.jpg" alt="Dropbox">
+        <span>Dropbox</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/salesforce/" class="portfolio-item" id="salesforce" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Glynn_Capital/2-387x627.jpg" alt="Salesforce">
+        <span>Salesforce</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/zoom/" class="portfolio-item" id="zoom" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/CBSi/1-387x627.jpg" alt="Zoom">
+        <span>Zoom</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/youtube/" class="portfolio-item" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Facebook_FukiSushi/1-387x627.jpg" alt="YouTube">
+        <span>YouTube</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/twitter/" class="portfolio-item" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Ancillary/1-388x628.jpg" alt="Twitter">
+        <span>Twitter</span>
+      </a>
+      <a href="https://northwooddp.com/portfolio/instacart/" class="portfolio-item" target="_blank" rel="noopener">
+        <img src="https://northwooddp.com/wp-content/uploads/Portfolio/Ancestry/1-387x627.jpg" alt="Instacart">
+        <span>Instacart</span>
+      </a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>1550 Atlantic Street, Union City, CA 94587 &bull; (510) 731-6505</p>
+    <p>&copy; Northwood Design Partners</p>
+  </footer>
+
+  <div id="ai-chat-widget">
+    <button id="ai-chat-toggle" aria-label="Open AI assistant">Ask Northwood</button>
+    <div id="ai-chat-panel">
+      <div class="chat-header">
+        <span>Northwood AI Assistant</span>
+        <button id="ai-chat-close" aria-label="Close">×</button>
+      </div>
+      <div id="ai-chat-messages"></div>
+      <div class="chat-input">
+        <input type="text" id="ai-chat-input" placeholder="Ask about products, pricing, or process...">
+        <button id="ai-chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+  <script src="ai-chat.js"></script>
+</body>
+</html>

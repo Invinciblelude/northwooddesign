@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partner Login – Northwood Design Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="../index.html" class="logo"><img src="https://northwooddp.com/wp-content/uploads/2019/11/NW-Logo-Nov-2019_RESIZED_TEST_2-2.png" alt="Northwood Design Partners" class="logo-img"></a>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../contact.html">Contact</a>
+      <a href="login.html" class="btn-outline">Partner Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="login-box">
+      <h1>Partner Login</h1>
+      <p style="color: var(--muted); font-size: 0.9rem; margin-bottom: 1rem;">Approved partners can browse the product catalog and request pricing.</p>
+      <form id="login-form">
+        <input type="text" id="email" placeholder="Email" required>
+        <input type="password" id="password" placeholder="Password" required>
+        <button type="submit">Sign In</button>
+      </form>
+      <p class="hint">Demo: use password <code>partner</code> to access</p>
+    </div>
+  </main>
+
+  <script>
+    if (sessionStorage.getItem('northwood_partner')) {
+      window.location.href = 'catalog.html';
+    }
+    document.getElementById('login-form').onsubmit = function(e) {
+      e.preventDefault();
+      const pw = document.getElementById('password').value;
+      if (pw === 'partner') {
+        sessionStorage.setItem('northwood_partner', '1');
+        window.location.href = 'catalog.html';
+      } else {
+        alert('Invalid credentials. Demo password: partner');
+      }
+    };
+  </script>
+</body>
+</html>

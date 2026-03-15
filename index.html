@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Northwood Design Partners – Partners in Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><img src="https://northwooddp.com/wp-content/uploads/2019/11/NW-Logo-Nov-2019_RESIZED_TEST_2-2.png" alt="Northwood Design Partners" class="logo-img"></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="members/login.html" class="btn-outline">Partner Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" style="background-image: url('https://northwooddp.com/wp-content/uploads/SLIDER_IMAGES/1_FIXED.jpg');"></div>
+      <div class="hero-content">
+        <h1>Design. Fabricate. Support.</h1>
+        <p>Standard and custom office furniture, and architectural millwork.</p>
+        <a href="portfolio.html" class="btn">View Our Work</a>
+      </div>
+    </section>
+
+    <section class="advantage">
+      <h2>The Northwood Advantage</h2>
+      <p class="tagline">Innovate. Support. Excel.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Flexible Scheduling</h3>
+          <p>Your timeline becomes our priority. We adjust and juggle our schedules several times each week to assure project lead times are on track. We accommodate to your project time requirements. We do not post lead times.</p>
+        </div>
+        <div class="card">
+          <h3>Selling Support</h3>
+          <p>At no charge, we will develop concept drawings and provide ongoing consultations. Our goal is for you and your customer's trust, that informed decisions lead to great results.</p>
+        </div>
+        <div class="card">
+          <h3>Excellence & Sustainability</h3>
+          <p>Sustainability and product quality are first principles; they are fundamental to our operating culture and inform all discussions. We wish to make positive contributions.</p>
+        </div>
+        <div class="card">
+          <h3>Customer Care</h3>
+          <p>Each inquiry and each order is valued and managed equally. Design features, materials and quotation requests are always specific. Our job is to pay attention and focus on expectations.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-preview">
+      <h2>A Glimpse Into Our Work</h2>
+      <div class="gallery-grid gallery-with-images">
+        <a href="portfolio.html#25-lusk" class="gallery-item"><img src="https://northwooddp.com/wp-content/uploads/Portfolio/25LUSK/6-388x628.jpg" alt="25 Lusk"><span>25 Lusk</span></a>
+        <a href="portfolio.html#555-fulton" class="gallery-item"><img src="https://northwooddp.com/wp-content/uploads/Portfolio/555Fulton/1aa-388x628.jpg" alt="555 Fulton"><span>555 Fulton</span></a>
+        <a href="portfolio.html#analog-devices" class="gallery-item"><img src="https://northwooddp.com/wp-content/uploads/Portfolio/AnalogDevices/1hero-388x628.jpg" alt="Analog Devices"><span>Analog Devices</span></a>
+        <a href="portfolio.html#ancestry" class="gallery-item"><img src="https://northwooddp.com/wp-content/uploads/Portfolio/Ancestry/1-388x628.jpg" alt="Ancestry"><span>Ancestry</span></a>
+        <a href="portfolio.html#google" class="gallery-item"><img src="https://northwooddp.com/wp-content/uploads/Portfolio/Google/1-387x627.jpg" alt="Google"><span>Google</span></a>
+        <a href="portfolio.html#facebook" class="gallery-item"><img src="https://northwooddp.com/wp-content/uploads/Portfolio/Facebook/2A-FACEBOOK-387x627.jpg" alt="Facebook"><span>Facebook</span></a>
+      </div>
+      <a href="portfolio.html" class="btn-outline">See Full Portfolio</a>
+    </section>
+
+    <section class="clients">
+      <h2>Clients</h2>
+      <div class="client-logos">
+        <img src="https://northwooddp.com/wp-content/uploads/Client_Slider_Final/salesforce.png" alt="Salesforce">
+        <img src="https://northwooddp.com/wp-content/uploads/Client_Slider_Final/splunk.png" alt="Splunk">
+        <img src="https://northwooddp.com/wp-content/uploads/Client_Slider_Final/twitter.png" alt="Twitter">
+        <img src="https://northwooddp.com/wp-content/uploads/Client_Slider_Final/samsung.png" alt="Samsung">
+        <img src="https://northwooddp.com/wp-content/uploads/Client_Slider_Final/paypal.png" alt="PayPal">
+        <img src="https://northwooddp.com/wp-content/uploads/Client_Slider_Final/analog-devices.png" alt="Analog Devices">
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Partners: Browse Catalog & Pricing</h2>
+      <p>Approved partners can access our product catalog and request quotes.</p>
+      <a href="members/login.html" class="btn">Partner Login</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>1550 Atlantic Street, Union City, CA 94587</p>
+    <p>(510) 731-6505</p>
+    <p>&copy; Northwood Design Partners</p>
+  </footer>
+
+  <div id="ai-chat-widget">
+    <button id="ai-chat-toggle" aria-label="Open AI assistant">Ask Northwood</button>
+    <div id="ai-chat-panel">
+      <div class="chat-header">
+        <span>Northwood AI Assistant</span>
+        <button id="ai-chat-close" aria-label="Close">×</button>
+      </div>
+      <div id="ai-chat-messages"></div>
+      <div class="chat-input">
+        <input type="text" id="ai-chat-input" placeholder="Ask about products, pricing, or process...">
+        <button id="ai-chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+  <script src="ai-chat.js"></script>
+</body>
+</html>

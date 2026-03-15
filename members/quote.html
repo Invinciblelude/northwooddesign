@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Request Quote – Northwood Design Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="members-wrap">
+  <header class="header">
+    <a href="../index.html" class="logo"><img src="https://northwooddp.com/wp-content/uploads/2019/11/NW-Logo-Nov-2019_RESIZED_TEST_2-2.png" alt="Northwood Design Partners" class="logo-img"></a>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../contact.html">Contact</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="quote.html">Request Quote</a>
+      <a href="#" id="logout" class="btn-outline">Logout</a>
+    </nav>
+  </header>
+
+  <main class="members-main">
+    <h1>Request a Quote</h1>
+    <p style="color: var(--muted); margin-bottom: 2rem;">We'll respond with pricing and availability. Concept drawings available at no charge.</p>
+
+    <form class="quote-form" id="quote-form" style="max-width: 500px;">
+      <label>Company / Partner Name</label>
+      <input type="text" name="company" required placeholder="Your company name">
+
+      <label>Contact Email</label>
+      <input type="email" name="email" required placeholder="email@company.com">
+
+      <label>Product or Project</label>
+      <input type="text" name="product" id="product" placeholder="e.g. Executive Desk – Oak, or custom project">
+
+      <label>Quantity (if applicable)</label>
+      <input type="number" name="qty" min="1" placeholder="1">
+
+      <label>Additional Details</label>
+      <textarea name="details" placeholder="Dimensions, finishes, timeline, or other requirements..."></textarea>
+
+      <button type="submit" class="btn">Submit Quote Request</button>
+    </form>
+  </main>
+
+  <script>
+    if (!sessionStorage.getItem('northwood_partner')) {
+      window.location.href = 'login.html';
+    }
+    const params = new URLSearchParams(location.search);
+    const item = params.get('item');
+    if (item) {
+      const labels = {
+        'exec-desk-oak': 'Executive Desk – Oak',
+        'standing-desk': 'Standing Desk – Walnut',
+        'conf-table': 'Conference Table – Maple',
+        'exec-chair': 'Executive Chair – Leather',
+        'conf-chair': 'Conference Chair – Fabric',
+        'lounge': 'Reception Lounge – Upholstered',
+        'reception-desk': 'Reception Desk – Custom',
+        'wall-unit': 'Wall Unit – Storage'
+      };
+      document.getElementById('product').value = labels[item] || item;
+    }
+    document.getElementById('quote-form').onsubmit = function(e) {
+      e.preventDefault();
+      alert('Quote request submitted! (Demo – in production this would email Northwood.)');
+    };
+    document.getElementById('logout').onclick = function(e) {
+      e.preventDefault();
+      sessionStorage.removeItem('northwood_partner');
+      window.location.href = '../index.html';
+    };
+  </script>
+</body>
+</html>

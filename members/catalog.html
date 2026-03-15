@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Catalog – Northwood Design Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="members-wrap">
+  <header class="header">
+    <a href="../index.html" class="logo"><img src="https://northwooddp.com/wp-content/uploads/2019/11/NW-Logo-Nov-2019_RESIZED_TEST_2-2.png" alt="Northwood Design Partners" class="logo-img"></a>
+    <nav class="nav">
+      <a href="../index.html">Home</a>
+      <a href="../portfolio.html">Portfolio</a>
+      <a href="../contact.html">Contact</a>
+      <a href="catalog.html">Catalog</a>
+      <a href="quote.html">Request Quote</a>
+      <a href="#" id="logout" class="btn-outline">Logout</a>
+    </nav>
+  </header>
+
+  <main class="members-main">
+    <h1>Product Catalog</h1>
+    <p style="color: var(--muted); margin-bottom: 2rem;">Browse products and access partner pricing. <a href="quote.html">Request a quote</a> for custom projects.</p>
+
+    <h2 style="font-size: 1.1rem; margin-bottom: 1rem;">Office Desks & Workstations</h2>
+    <div class="catalog-grid">
+      <div class="catalog-item">
+        <div class="thumb">Desk</div>
+        <div class="body">
+          <h3>Executive Desk – Oak</h3>
+          <p class="price">From $1,200</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">72" × 36" • Custom finishes available</p>
+          <a href="quote.html?item=exec-desk-oak" class="btn">Request Quote</a>
+        </div>
+      </div>
+      <div class="catalog-item">
+        <div class="thumb">Desk</div>
+        <div class="body">
+          <h3>Standing Desk – Walnut</h3>
+          <p class="price">From $1,800</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Electric height adjust • 60" × 30"</p>
+          <a href="quote.html?item=standing-desk" class="btn">Request Quote</a>
+        </div>
+      </div>
+      <div class="catalog-item">
+        <div class="thumb">Desk</div>
+        <div class="body">
+          <h3>Conference Table – Maple</h3>
+          <p class="price">From $3,500</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Custom sizes • 8–16 person</p>
+          <a href="quote.html?item=conf-table" class="btn">Request Quote</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="font-size: 1.1rem; margin: 2rem 0 1rem;">Seating</h2>
+    <div class="catalog-grid">
+      <div class="catalog-item">
+        <div class="thumb">Chair</div>
+        <div class="body">
+          <h3>Executive Chair – Leather</h3>
+          <p class="price">From $650</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Ergonomic • Multiple colors</p>
+          <a href="quote.html?item=exec-chair" class="btn">Request Quote</a>
+        </div>
+      </div>
+      <div class="catalog-item">
+        <div class="thumb">Chair</div>
+        <div class="body">
+          <h3>Conference Chair – Fabric</h3>
+          <p class="price">From $420</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Stackable • 12+ fabric options</p>
+          <a href="quote.html?item=conf-chair" class="btn">Request Quote</a>
+        </div>
+      </div>
+      <div class="catalog-item">
+        <div class="thumb">Chair</div>
+        <div class="body">
+          <h3>Reception Lounge – Upholstered</h3>
+          <p class="price">From $890</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Modular • Custom configurations</p>
+          <a href="quote.html?item=lounge" class="btn">Request Quote</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="font-size: 1.1rem; margin: 2rem 0 1rem;">Architectural Millwork</h2>
+    <div class="catalog-grid">
+      <div class="catalog-item">
+        <div class="thumb">Millwork</div>
+        <div class="body">
+          <h3>Reception Desk – Custom</h3>
+          <p class="price">Quote on request</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Custom design • Built to spec</p>
+          <a href="quote.html?item=reception-desk" class="btn">Request Quote</a>
+        </div>
+      </div>
+      <div class="catalog-item">
+        <div class="thumb">Millwork</div>
+        <div class="body">
+          <h3>Wall Unit – Storage</h3>
+          <p class="price">From $2,200</p>
+          <p style="font-size: 0.85rem; color: var(--muted);">Modular • Integrated filing</p>
+          <a href="quote.html?item=wall-unit" class="btn">Request Quote</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    if (!sessionStorage.getItem('northwood_partner')) {
+      window.location.href = 'login.html';
+    }
+    document.getElementById('logout').onclick = function(e) {
+      e.preventDefault();
+      sessionStorage.removeItem('northwood_partner');
+      window.location.href = '../index.html';
+    };
+  </script>
+</body>
+</html>

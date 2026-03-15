@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Northwood Design Partners</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo"><img src="https://northwooddp.com/wp-content/uploads/2019/11/NW-Logo-Nov-2019_RESIZED_TEST_2-2.png" alt="Northwood Design Partners" class="logo-img"></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+      <a href="members/login.html" class="btn-outline">Partner Login</a>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <h1>Contact Us</h1>
+    <div class="info">
+      <p><strong>Address</strong></p>
+      <p>1550 Atlantic Street, Union City, CA 94587</p>
+      <p><strong>Phone</strong></p>
+      <p>(510) 731-6505</p>
+      <p><strong>Email</strong></p>
+      <p>info@northwooddp.com</p>
+    </div>
+    <h2 style="margin-bottom: 1rem; font-size: 1.1rem;">Questions or Quote Requests</h2>
+    <p style="color: var(--muted); margin-bottom: 1.5rem;">Reach out for concept drawings, consultations, or project inquiries.</p>
+    <a href="mailto:info@northwooddp.com" class="btn">Email Us</a>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; Northwood Design Partners</p>
+  </footer>
+
+  <div id="ai-chat-widget">
+    <button id="ai-chat-toggle" aria-label="Open AI assistant">Ask Northwood</button>
+    <div id="ai-chat-panel">
+      <div class="chat-header">
+        <span>Northwood AI Assistant</span>
+        <button id="ai-chat-close" aria-label="Close">×</button>
+      </div>
+      <div id="ai-chat-messages"></div>
+      <div class="chat-input">
+        <input type="text" id="ai-chat-input" placeholder="Ask about products, pricing, or process...">
+        <button id="ai-chat-send">Send</button>
+      </div>
+    </div>
+  </div>
+  <script src="ai-chat.js"></script>
+</body>
+</html>
